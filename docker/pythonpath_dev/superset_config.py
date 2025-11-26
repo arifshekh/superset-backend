@@ -30,7 +30,7 @@ from flask_caching.backends.filesystemcache import FileSystemCache
 logger = logging.getLogger()
 
 # Security configurations
-# WTF_CSRF_ENABLED = False
+WTF_CSRF_ENABLED = False
 ENABLE_PROXY_FIX = True
 ENABLE_CORS = True
 SESSION_COOKIE_SAMESITE = None
